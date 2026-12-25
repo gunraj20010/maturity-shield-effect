@@ -4,6 +4,8 @@
 
 Gunraj Singh Anand — Independent researcher, New Delhi, India
 
+Guidance: Adam Solomon
+
 Working paper / preprint, December 2026. **Not peer reviewed.** No institutional endorsement is claimed.
 
 ## Abstract
